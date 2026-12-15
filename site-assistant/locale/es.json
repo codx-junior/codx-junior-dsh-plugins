@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Asistente del sitio",
+    "description": "Añade un editor DSH simplificado solo de chat en /dsh/editor y sirve la interfaz completa de DSH en /dsh/admin. El sitio web público en / es independiente. Inicia sesión en cualquiera de las rutas de DSH con el token de lanzamiento; el botón Admin del editor abre /dsh/admin. La vista simplificada conserva el espacio de trabajo, las sesiones y los permisos existentes, oculta los selectores de modelo, preajuste, plan, actividad y permisos dentro de su propio compositor y muestra las conversaciones recientes en la barra lateral. Ocultar esos controles no cambia el modelo, el sandbox ni la política de aprobación del perfil. La autenticación no cambia: cualquiera que tenga el token de DSH o un navegador con sesión iniciada tiene acceso de propietario."
+  }
+}

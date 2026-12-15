@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Site assistant",
+    "description": "Adds a token-gated chat-only DSH editor at /dsh/editor and serves the full DSH interface at /dsh/admin. The public website at / is separate. Sign in at either DSH path with the launch token; the editor's Admin button then opens /dsh/admin. The simplified view keeps the existing workspace, sessions, and permissions, hides the model, preset, plan, activity, and permission pickers inside its own composer, and shows recent conversations in its sidebar. Hiding those controls does not change the profile's model, sandbox, or approval settings. Authentication is unchanged: anyone with the DSH token or a signed-in browser has owner access."
+  }
+}
