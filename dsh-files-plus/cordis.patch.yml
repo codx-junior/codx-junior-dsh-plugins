@@ -1,0 +1,7 @@
+# Replace the stock Files sidebar with the fork that shows hidden entries by
+# default and carries the editor/creator/delete actions.
+- id: ui-sidebar-files
+  disabled: true
+- insert:
+    - id: files-plus
+      name: '@local/dsh-files-plus'

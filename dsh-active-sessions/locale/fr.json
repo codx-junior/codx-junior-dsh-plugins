@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sessions actives",
+    "description": "Ajoute une section « Sessions actives » au-dessus de « Espaces de travail » dans la barre latérale gauche. Elle liste les sessions en cours, celles qui attendent votre réponse et celles qui ont un résultat non lu, avec les mêmes lignes et actions que la liste des sessions. Lorsqu'aucune session n'est active, elle garde son en-tête et affiche un état vide. Désactiver ce paquet restaure le navigateur d'espaces de travail d'origine."
+  }
+}

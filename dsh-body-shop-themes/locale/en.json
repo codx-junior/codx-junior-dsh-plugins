@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Body Shop themes",
+    "description": "Six colour themes from the DSH Body Shop studies, some with a type shift, and a picker under Settings → Body Shop. Choose Native, DSH Boy, DSH/OS, Cockpit, Riot or Starry Night, or follow the built-in DSH appearance. Themes layer over the built-in appearance, set the plain Light or Dark scheme they need, and can be removed with Follow DSH appearance. They override colour tokens and, where noted, font families; they do not re-layout the interface. The last choice is saved for this Host and is not applied while the plugin is disabled."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: cj-cloud-servers
+      name: '@local/cj-cloud-servers'

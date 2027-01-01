@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Body Shop 主题",
+    "description": "来自 DSH Body Shop 研究的六套配色主题（部分包含字体变化），并在“设置 → Body Shop”中提供选择器。可选择 Native、DSH Boy、DSH/OS、Cockpit、Riot 或 Starry Night，也可跟随 DSH 内置外观。主题会叠加在内置外观之上，设置所需的浅色或深色方案，并可通过“跟随 DSH 外观”移除。它们仅覆盖颜色令牌及相应字体族，不会重新排列界面布局。上次选择会保存在此 Host 上；停用插件时不会应用。"
+  }
+}

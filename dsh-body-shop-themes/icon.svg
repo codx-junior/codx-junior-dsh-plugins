@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="body-shop-icon-clip"><rect x="2" y="2" width="60" height="60" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#body-shop-icon-clip)">
+    <rect x="2" y="2" width="60" height="60" fill="#101318"/>
+    <path d="M2 2h60v11L2 23Z" fill="#F7F3EB"/>
+    <path d="M2 23 62 13v11L2 35Z" fill="#9BBC0F"/>
+    <path d="M2 35 62 24v11L2 47Z" fill="#4BE0A0"/>
+    <path d="M2 47 62 35v11L2 58Z" fill="#FFB454"/>
+    <path d="M2 58 62 47v15H2Z" fill="#FF3D00"/>
+    <path d="M42 2h20v19L42 25Z" fill="#F2C14E"/>
+  </g>
+  <path d="M32 14l4.4 12.1L49 30.5l-12.6 4.4L32 47.5l-4.4-12.6L15 30.5l12.6-4.4Z" fill="#101318" opacity=".62"/>
+  <path d="M32 17l3.6 9.9 9.9 3.6-9.9 3.6L32 44l-3.6-9.9-9.9-3.6 9.9-3.6Z" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sesiones activas",
+    "description": "Añade una sección Sesiones activas encima de Espacios de trabajo en la barra lateral izquierda. Muestra los chats en ejecución, los que esperan tu respuesta y los que tienen un resultado sin leer, con las mismas filas y acciones que la lista de sesiones. Cuando no hay nada activo, mantiene su encabezado y muestra un estado vacío. Desactivar este paquete restaura el explorador de espacios de trabajo original."
+  }
+}

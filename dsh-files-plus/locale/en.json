@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Files plus",
+    "description": "Replaces the Files sidebar with a version that shows hidden entries by default and can edit, create, and delete workspace text files and create folders. The Files search bar's eye still toggles hidden entries. In the Files panel, right-click a file for Edit file and Delete file, right-click a directory for New file… and New folder…, or right-click the tree's empty space for the workspace root's New file… and New folder…. New files and folders start in the workspace root or the selected directory, or in any subdirectory by typing a relative path such as src/notes.txt; missing parent directories are created. The editor reads and writes through the Session's workspace and file policy, rejects paths outside that workspace, saves only UTF-8 text, and guards edits and deletes against changes made since the file was read. New files fail if they already exist, and New folder fails if the path already exists. Saves follow the Session's current file policy, so a read-only Session rejects them. It cannot delete or rename folders, rename files, or add drag-and-drop, and the editor is limited to the first 5,000 lines of a file. Turning the bundle off restores the stock Files sidebar."
+  }
+}

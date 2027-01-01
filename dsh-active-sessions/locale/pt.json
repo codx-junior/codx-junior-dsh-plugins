@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sessões ativas",
+    "description": "Adiciona uma seção «Sessões ativas» acima de «Espaços de trabalho» na barra lateral esquerda. Ela lista as sessões em execução, as que aguardam sua resposta e as que têm um resultado não lido, usando as mesmas linhas e ações da lista de sessões do espaço de trabalho. Quando não há nenhuma sessão ativa, a seção mantém o cabeçalho e mostra um estado vazio. Desativar este pacote restaura o navegador de espaços de trabalho original."
+  }
+}

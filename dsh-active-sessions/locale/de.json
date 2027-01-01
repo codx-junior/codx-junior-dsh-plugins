@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Aktive Sitzungen",
+    "description": "Fügt in der linken Seitenleiste oberhalb von „Arbeitsbereiche“ einen Abschnitt „Aktive Sitzungen“ hinzu. Er listet Sitzungen auf, die laufen, auf Ihre Antwort warten oder ein ungelesenes Ergebnis haben, und verwendet dieselben Zeilen und Aktionen wie die Arbeitsbereichssitzungsliste. Ohne aktive Sitzungen behält er seine Überschrift und zeigt einen leeren Zustand. Das Deaktivieren dieses Pakets stellt den ursprünglichen Arbeitsbereichsbrowser wieder her."
+  }
+}

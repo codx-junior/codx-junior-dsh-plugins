@@ -1,0 +1,3 @@
+- insert:
+    - id: body-shop-themes
+      name: '@local/dsh-body-shop-themes'

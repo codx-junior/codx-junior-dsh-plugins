@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Panel en vivo del agente",
+    "description": "Sigue cada turno agéntico con una hoja de ruta HTML en vivo, la llamada de herramienta actual, el trabajo completado, los errores y los archivos. El plugin escribe un HTML autocontenido en .dsh/live-dashboards, lo actualiza durante el turno, lo presenta como entrega y lo abre en la barra lateral derecha en escritorio. Una franja de progreso sobre el compositor permite abrir el panel de nuevo. Las pestañas de menos de 769 px no se abren automáticamente. Desactivar el plugin detiene los nuevos paneles, actualizaciones y entregas; los HTML existentes permanecen en el espacio de trabajo."
+  }
+}

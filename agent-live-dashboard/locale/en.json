@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent live dashboard",
+    "description": "Follow every agentic turn in a live HTML roadmap with the current tool call, completed work, errors, and files. The plugin writes a self-contained dashboard HTML file into .dsh/live-dashboards, updates it as the turn proceeds, presents it as a delivery, and opens it in the right Sidebar on desktop. A compact progress strip above the composer opens the same dashboard again after the tab is closed. Tabs below 769px are not opened automatically. Turning the plugin off stops new dashboards, updates, and deliveries; existing HTML files stay in the workspace."
+  }
+}

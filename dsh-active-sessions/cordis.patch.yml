@@ -1,0 +1,7 @@
+# Replace the stock Workspace browser with the fork that adds an Active
+# sessions section above the Workspaces header.
+- id: ui-workspace
+  disabled: true
+- insert:
+    - id: active-sessions
+      name: '@local/dsh-active-sessions'

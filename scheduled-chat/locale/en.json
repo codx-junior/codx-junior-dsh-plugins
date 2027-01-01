@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Scheduled chat tasks",
+    "description": "Schedule one-off or recurring instructions by asking an agent in chat. The schedule_chat_task tool supports after, at, every, daily, weekdays (Monday to Friday), and weekly schedules at a local time with an explicit time zone. Tasks can deliver to this conversation, one reused new chat, or a new chat on every run, optionally in a chosen project/workspace. Run /schedule-help for examples and destination rules. Tasks are stored by DSH's Schedule service, appear in Automation tasks, and survive Host restarts. Delivery requires the Host to be running; after a restart, an overdue one-off task is delivered when the Host checks stored tasks, and a recurring task delivers only its latest missed occurrence. One task has one destination; create one task per chat or project. Turning the plugin off removes the tool and help command, but existing tasks stay active and continue to deliver."
+  }
+}

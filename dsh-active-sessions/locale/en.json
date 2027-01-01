@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Active sessions",
+    "description": "Adds an Active sessions section above Workspaces in the left sidebar. It lists chats that are running, waiting for you, or have an unread result, using the same rows and actions as the workspace session list. When nothing is active, it keeps its header and shows an empty state. Turning this bundle off restores the stock Workspaces browser."
+  }
+}

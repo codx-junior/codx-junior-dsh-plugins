@@ -1,0 +1,43 @@
+{
+  "name": "@local/scheduled-chat",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Schedule one-off and recurring chat tasks, including new chats in projects.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "when.js",
+    "projects.js",
+    "help.js",
+    "command.js",
+    "targets.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-schedule": "^0.3.0-rc.3",
+    "@deepseek-ai/dsh-subagent": "^0.3.0-rc.3",
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.3"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-schedule": "^0.3.0-rc.3",
+    "@deepseek-ai/dsh-subagent": "^0.3.0-rc.3",
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

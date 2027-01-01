@@ -1,0 +1,3 @@
+- insert:
+    - id: scheduled-chat
+      name: '@local/scheduled-chat'
