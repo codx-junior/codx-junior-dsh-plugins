@@ -2,7 +2,7 @@
 
 `@local/agent-live-dashboard` turns every agentic turn into a live, self-contained HTML progress dashboard inside the DeepSeek Harness right Sidebar.
 
-![Agent live dashboard icon](./icon.svg)
+![Agent live dashboard social card](../docs/social/agent-live-dashboard.png)
 
 ## What it does
 
@@ -13,6 +13,12 @@
 - Records the generated HTML through `deliverables/presented`, so it appears with the other delivered files at the end of the turn.
 - Supports light and dark themes inside the generated page and its right-Sidebar tab.
 - Adds a short model-guidance note asking agents to keep `todo_write` current on multi-step work (only when `todo_write` is available).
+
+## Screenshot
+
+<img src="../docs/screenshots/agent-live-dashboard.png" alt="Generated agent live dashboard" width="320">
+
+*A generated dashboard for one turn, showing the current step and roadmap.*
 
 ## Use it
 

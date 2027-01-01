@@ -1,5 +1,7 @@
 # Active sessions
 
+![Active sessions social card](../docs/social/active-sessions.png)
+
 A profile bundle that adds an **Active sessions** section to the left sidebar,
 between the New session button and the Workspaces section.
 
@@ -18,6 +20,12 @@ list. Active chats are still present in their regular Workspace groups.
 When no chat is active, the section keeps its header and shows a short empty
 state. The section is hidden while the sidebar is collapsed or a session search
 is open.
+
+## Screenshot
+
+<img src="../docs/screenshots/active-sessions.png" alt="Active sessions section in the left sidebar" width="400">
+
+*Screenshot with example chat titles.*
 
 ## Implementation
 

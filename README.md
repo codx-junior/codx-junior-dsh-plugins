@@ -2,17 +2,43 @@
 
 DeepSeek Harness (DSH) plugins maintained by codx-junior.
 
+<p align="center">
+  <img src="./docs/hero.png" alt="DSH plugins — seven add-ons for DeepSeek Harness" width="960">
+</p>
+
 ## Plugins
 
 | Plugin | Package | Summary |
 | --- | --- | --- |
 | [Site assistant](./site-assistant/) | `@local/site-assistant` | Token-gated, chat-only DSH editor at `/dsh/editor`, with the full DSH interface at `/dsh/admin`. |
 | [Agent live dashboard](./agent-live-dashboard/) | `@local/agent-live-dashboard` | Live roadmap, activity, errors, and files for every agentic turn, shown in the right Sidebar and delivered as an HTML file. |
-| [Cloud servers](./cj-cloud-servers/) | `@local/cj-cloud-servers` | Cloud engine servers as cards in the right Sidebar, with UI tabs, install logs, SSH links, and start/stop/restart/remove controls. |
+| [Cloud servers](./cj-cloud-servers/) | `@local/cj-cloud-servers` | Cloud engine servers as cards in the right Sidebar, with UI tabs, install logs, SSH commands, and start/stop/restart/remove controls. |
 | [Active sessions](./dsh-active-sessions/) | `@local/dsh-active-sessions` | An Active sessions section above Workspaces for running, waiting, and unread chats. |
 | [Files plus](./dsh-files-plus/) | `@local/dsh-files-plus` | A Files sidebar that shows hidden entries and adds text editing, file creation, and deletion. |
 | [Body Shop themes](./dsh-body-shop-themes/) | `@local/dsh-body-shop-themes` | Six Body Shop colour themes with a picker under Settings → Body Shop. |
 | [Scheduled chat tasks](./scheduled-chat/) | `@local/scheduled-chat` | One-off and recurring chat instructions, including fresh or reusable chats in chosen projects. |
+
+## Gallery
+
+Click a card to open the plugin README.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="./site-assistant/"><img src="./docs/social/site-assistant.png" alt="Site assistant" width="440"></a></td>
+    <td width="50%" align="center"><a href="./agent-live-dashboard/"><img src="./docs/social/agent-live-dashboard.png" alt="Agent live dashboard" width="440"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="./cj-cloud-servers/"><img src="./docs/social/cloud-servers.png" alt="Cloud servers" width="440"></a></td>
+    <td width="50%" align="center"><a href="./dsh-active-sessions/"><img src="./docs/social/active-sessions.png" alt="Active sessions" width="440"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="./dsh-files-plus/"><img src="./docs/social/files-plus.png" alt="Files plus" width="440"></a></td>
+    <td width="50%" align="center"><a href="./dsh-body-shop-themes/"><img src="./docs/social/body-shop-themes.png" alt="Body Shop themes" width="440"></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="./scheduled-chat/"><img src="./docs/social/scheduled-chat.png" alt="Scheduled chat tasks" width="440"></a></td>
+  </tr>
+</table>
 
 ## Site assistant
 

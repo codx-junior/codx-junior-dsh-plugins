@@ -1,5 +1,7 @@
 # Site assistant
 
+![Site assistant social card](../docs/social/site-assistant.png)
+
 This bundle provides the two token-gated DSH views:
 
 - **`/dsh/editor`** shows the simplified, chat-only editor. Its **Admin** button

@@ -1,5 +1,7 @@
 # Files plus
 
+![Files plus social card](../docs/social/files-plus.png)
+
 A profile bundle that replaces the stock **Files** sidebar with a version that:
 
 - shows hidden entries by default (the eye in the search bar still toggles them);
@@ -30,6 +32,16 @@ and applies the Session's current filesystem sandbox policy, so a read-only
 Session rejects saves. Edits and deletes
 use optimistic concurrency: a change made after the editor or confirm dialog
 opened rejects the operation instead of overwriting it.
+
+## Screenshots
+
+<img src="../docs/screenshots/files-plus.png" alt="Files plus sidebar with Edit file and Delete file actions" width="540">
+
+*The Files sidebar with hidden entries and the file action menu.*
+
+<img src="../docs/screenshots/files-plus-editor.png" alt="Files plus text editor" width="720">
+
+*The browser editor, with version-checked saves.*
 
 ## Limitations
 

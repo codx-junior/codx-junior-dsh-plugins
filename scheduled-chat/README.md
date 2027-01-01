@@ -1,5 +1,7 @@
 # Scheduled chat tasks
 
+![Scheduled chat tasks social card](../docs/social/scheduled-chat.png)
+
 `@local/scheduled-chat` lets an agent schedule a one-off or repeating instruction for later. The plugin registers:
 
 - `schedule_chat_task`, a model tool for creating tasks.
@@ -54,6 +56,16 @@ One task has one destination. To cover multiple chats or projects, create one ta
 ## Help command
 
 Run `/schedule-help` in a conversation. It shows the schedule types, destination choices, limits, and the registered projects you can name, plus the current conversation's project.
+
+## Screenshots
+
+<img src="../docs/screenshots/scheduled-chat-help.png" alt="The /schedule-help slash command in the composer" width="900">
+
+*The `/schedule-help` command is discoverable from the composer.*
+
+<img src="../docs/screenshots/automation-tasks.png" alt="Automation tasks page" width="760">
+
+*Scheduled chat tasks are managed in Automation tasks.*
 
 ## Limits
 

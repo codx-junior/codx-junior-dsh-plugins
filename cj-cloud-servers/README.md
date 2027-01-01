@@ -1,5 +1,7 @@
 # Cloud servers
 
+![Cloud servers social card](../docs/social/cloud-servers.png)
+
 A DSH UI plugin that brings codx-cloud-engine servers into the right sidebar.
 
 ## Usage
@@ -17,6 +19,12 @@ provider tab reloads its URL from the Host configuration. The provider
 sign-in page sends `X-Frame-Options: DENY`, so the tab includes a note and a
 visible **Open in a new tab** fallback. The header's external-link button
 opens the same provider URL in a new browser tab.
+
+## Screenshot
+
+<img src="../docs/screenshots/cloud-servers.png" alt="Cloud servers in the right sidebar" width="600">
+
+*Screenshot with example server data.*
 
 ## Session links
 
